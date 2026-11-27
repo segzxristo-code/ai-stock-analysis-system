@@ -26,11 +26,11 @@ Traditional stock market evaluation separates technical price forecasting from f
 ---
 
 ## Key Results & Findings
-Markdown
+
 ### Visualizations
 ![AAPL Hourly Stock Price](AAPL_hourly_history.png)
 ![LSTM Model Performance](AAPL_model_performance.png)
-![AAPL 24-Hour Price Forecast](AAPL_24
+![AAPL 24-Hour Price Forecast](AAPL_24h_forecast.png)
 
 ### 1. LSTM Forecasting Performance (AAPL)
 Evaluated on 297 hourly data points (October 6 – December 4, 2025), yielding 237 sliding-window sequences (189 training, 48 testing)
