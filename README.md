@@ -21,14 +21,19 @@ Traditional stock market evaluation separates technical price forecasting from f
 
 3. **AI-Powered Financial Ratio Analysis**
    * Evaluates **10 key financial ratios** across **Liquidity** (Current, Quick, Cash), **Profitability** (ROE, ROA, Net Margin), and **Leverage** (Debt-to-Equity, Debt-to-Assets).
-   * Sends structured financial metrics for major tech equities (**AAPL, TSLA, MSFT, GOOGL**) to **DeepSeek-R1** (`temperature=0.7`) via OpenRouter API to generate automated strengths, weaknesses, buy considerations, and risk cautions[cite: 1].
+   * Sends structured financial metrics for major tech equities (**AAPL, TSLA, MSFT, GOOGL**) to **DeepSeek-R1** (`temperature=0.7`) via OpenRouter API to generate automated strengths, weaknesses, buy considerations, and risk cautions
 
 ---
 
 ## Key Results & Findings
+Markdown
+### Visualizations
+![AAPL Hourly Stock Price](AAPL_hourly_history.png)
+![LSTM Model Performance](AAPL_model_performance.png)
+![AAPL 24-Hour Price Forecast](AAPL_24
 
 ### 1. LSTM Forecasting Performance (AAPL)
-Evaluated on 297 hourly data points (October 6 – December 4, 2025), yielding 237 sliding-window sequences (189 training, 48 testing)[cite: 1]:
+Evaluated on 297 hourly data points (October 6 – December 4, 2025), yielding 237 sliding-window sequences (189 training, 48 testing)
 
 | Metric | Training Set | Test Set |
 | :--- | :---: | :---: |
@@ -37,7 +42,7 @@ Evaluated on 297 hourly data points (October 6 – December 4, 2025), yielding 2
 | **$R^2$ Score** | 0.7252 | -2.4248 |
 
 * **24-Hour Forward Forecast:** Predicted a **2.69% ($7.54) decline** for AAPL over a 24-hour horizon, moving from **$280.65** to **$277.79** (1h), **$276.62** (6h), **$275.17** (12h), and **$273.11** (24h).
-* **Model Insight:** While the network captured training trends effectively ($R^2 = 0.7252$), negative test $R^2$ highlights the difficulty of short-horizon hourly financial time-series generalization without external sentiment or macroeconomic features[cite: 1].
+* **Model Insight:** While the network captured training trends effectively ($R^2 = 0.7252$), negative test $R^2$ highlights the difficulty of short-horizon hourly financial time-series generalization without external sentiment or macroeconomic features
 
 ### 2. Comparative Financial Ratio Analysis (FY2024)
 
@@ -54,7 +59,7 @@ Evaluated on 297 hourly data points (October 6 – December 4, 2025), yielding 2
 * **AAPL:** Industry-leading ROE (147%) and revenue ($391B), offset by tighter liquidity (1.07x) and higher leverage (1.97x).
 * **GOOGL:** Strongest balance sheet liquidity (2.74x current ratio) and lowest debt-to-equity (0.12x) alongside 27% net margins.
 * **MSFT:** Highest net profit margin (36%) with balanced leverage (0.41x) and strong ROE (36%).
-* **TSLA:** Solid liquidity (1.84x) and low leverage (0.18x), though trailing peers in profitability and asset efficiency[cite: 1].
+* **TSLA:** Solid liquidity (1.84x) and low leverage (0.18x), though trailing peers in profitability and asset efficiency
 
 ---
 
